@@ -1,0 +1,710 @@
+/* RESET & BASE STYLES */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #f0f4f8;
+    line-height: 1.6;
+    background-color: #0b132b;
+}
+
+.container {
+    width: 88%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* HEADER MENU (STICKY NAVBAR) */
+header {
+    background-color: rgba(11, 19, 43, 0.95);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(0, 180, 216, 0.2);
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0;
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: 700;
+    color: #ffffff;
+    letter-spacing: 0.5px;
+}
+
+.logo span {
+    color: #00b4d8;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    align-items: center;
+}
+
+nav ul li {
+    margin-left: 30px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #94a3b8;
+    font-weight: 500;
+    font-size: 15px;
+    transition: all 0.3s ease;
+}
+
+nav ul li a:hover, nav ul li a.active {
+    color: #00b4d8;
+}
+
+.menu-toggle, .hamburger {
+    display: none;
+}
+
+/* HERO SECTION */
+.hero {
+    background: radial-gradient(circle at top right, rgba(0, 180, 216, 0.15), transparent), 
+                radial-gradient(circle at bottom left, rgba(10, 147, 150, 0.1), transparent);
+    padding: 180px 0 120px 0;
+    text-align: center;
+}
+
+.hero-tag {
+    background-color: rgba(0, 180, 216, 0.1);
+    color: #00b4d8;
+    padding: 6px 16px;
+    border-radius: 50px;
+    font-size: 14px;
+    font-weight: 600;
+    display: inline-block;
+    margin-bottom: 20px;
+    border: 1px solid rgba(0, 180, 216, 0.2);
+}
+
+.hero h1 {
+    font-size: 46px;
+    margin-bottom: 25px;
+    line-height: 1.2;
+    color: #ffffff;
+    font-weight: 700;
+}
+
+.hero h1 span {
+    background: linear-gradient(to right, #00b4d8, #52b788);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.hero p {
+    font-size: 19px;
+    margin-bottom: 40px;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+    color: #94a3b8;
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, #00b4d8 0%, #0077b6 100%);
+    color: #fff;
+    padding: 14px 35px;
+    text-decoration: none;
+    font-weight: 600;
+    border-radius: 30px;
+    transition: all 0.3s;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    box-shadow: 0 4px 15px rgba(0, 180, 216, 0.3);
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(0, 180, 216, 0.5);
+}
+
+/* COMMON SECTION STYLES */
+section {
+    padding: 100px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.section-title {
+    text-align: center;
+    font-size: 36px;
+    color: #ffffff;
+    margin-bottom: 15px;
+    font-weight: 700;
+}
+
+.section-subtitle {
+    text-align: center;
+    color: #94a3b8;
+    max-width: 600px;
+    margin: 0 auto 60px auto;
+    font-size: 16px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 30px;
+}
+
+.card {
+    background: #1c2541; 
+    padding: 40px 30px;
+    border-radius: 16px;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    transition: all 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    border-color: rgba(0, 180, 216, 0.3);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+/* PROBLEMS SECTION */
+.problems {
+    background-color: #0b132b;
+}
+
+.problem-card {
+    position: relative;
+    overflow: hidden;
+}
+
+.problem-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 4px;
+    height: 100%;
+    background-color: #ef4444;
+}
+
+.problem-card h3 {
+    color: #ffffff;
+    margin-bottom: 15px;
+    font-size: 20px;
+}
+
+.problem-card p {
+    color: #94a3b8;
+    font-size: 15px;
+}
+
+.problem-meta {
+    margin-top: 15px;
+    padding-top: 15px;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+    font-size: 13px;
+    color: #ef4444;
+    font-weight: 600;
+}
+
+/* SOLUTIONS SECTION */
+.solutions {
+    background-color: #111a36;
+}
+
+.solution-card {
+    position: relative;
+}
+
+.solution-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 4px;
+    height: 100%;
+    background-color: #52b788;
+}
+
+.solution-card .icon {
+    font-size: 40px;
+    margin-bottom: 20px;
+    background: linear-gradient(135deg, #00b4d8, #52b788);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    display: inline-block;
+}
+
+.solution-card h3 {
+    color: #ffffff;
+    margin-bottom: 15px;
+    font-size: 22px;
+}
+
+.solution-card p {
+    color: #94a3b8;
+    font-size: 15px;
+    margin-bottom: 15px;
+}
+
+.solution-tech {
+    font-size: 13px;
+    color: #52b788;
+    font-weight: 600;
+    background-color: rgba(82, 183, 136, 0.1);
+    padding: 4px 10px;
+    border-radius: 4px;
+    display: inline-block;
+}
+
+/* =========================================================================
+   STYLING CENTRAL: DEMO AREA & INTERACTIVE MODUL GLOBAL ARCHITECTURE
+   ========================================================================= */
+.demo-area {
+    margin-top: 50px;
+    display: none;
+    background: #1c2541;
+    border: 2px dashed #00b4d8;
+    padding: 40px;
+    border-radius: 16px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.demo-area h4 {
+    color: #ffffff;
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.demo-instructions {
+    color: #94a3b8;
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+
+/* Kumpulan Kontrol Tombol Aksi */
+.demo-btn-group {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    margin-bottom: 25px;
+    flex-wrap: wrap;
+}
+
+.demo-btn-group button {
+    padding: 10px 20px;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: opacity 0.2s, transform 0.2s;
+}
+
+.demo-btn-group button:hover {
+    opacity: 0.9;
+    transform: translateY(-1px);
+}
+
+.btn-action-danger { background-color: #ef4444; }
+.btn-action-success { background-color: #52b788; }
+.btn-action-cyan { background-color: #00b4d8; }
+.btn-action-orange { background-color: #f59e0b; }
+
+/* Kotak Simulasi / Konsol Utama */
+.simulation-box {
+    background: #0b132b;
+    padding: 25px;
+    border-radius: 12px;
+    max-width: 680px;
+    margin: 0 auto;
+    text-align: left;
+    border: 1px solid rgba(0, 180, 216, 0.15);
+}
+
+.status-text {
+    color: #ffffff;
+    font-size: 15px;
+    margin-bottom: 12px;
+}
+
+.status-online { color: #52b788; font-weight: bold; }
+.status-offline { color: #ef4444; font-weight: bold; }
+
+.console-box {
+    font-family: monospace;
+    font-size: 14px;
+    color: #94a3b8;
+    background: #070d1f;
+    padding: 15px;
+    border-radius: 6px;
+    min-height: 80px;
+    line-height: 1.6;
+}
+
+/* Penanda Alert di Dalam Konsol */
+.console-alert-danger { color: #ef4444; font-weight: bold; margin-bottom: 4px; }
+.console-alert-success { color: #52b788; font-weight: bold; margin-top: 4px; margin-bottom: 8px; }
+.console-alert-info { color: #00b4d8; font-weight: bold; margin-top: 4px; }
+
+/* =========================================================================
+   MODUL 1 SUB-ELEMENT: DAFTAR BERKAS MATEMATIKA OFFLINE (TEMA BARU)
+   ========================================================================= */
+.modul-container {
+    margin-top: 25px;
+    background: #111a36;
+    border-radius: 12px;
+    padding: 20px;
+    text-align: left;
+    border: 1px solid rgba(0, 180, 216, 0.25);
+}
+
+.modul-header {
+    color: #ffffff;
+    font-size: 15px;
+    margin-bottom: 15px;
+    font-weight: 600;
+    border-bottom: 1px solid rgba(0, 180, 216, 0.15);
+    padding-bottom: 10px;
+    letter-spacing: 0.3px;
+}
+
+.modul-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #1c2541;
+    padding: 14px 18px;
+    border-radius: 8px;
+    margin-bottom: 12px;
+    transition: all 0.2s ease;
+    border: 1px solid rgba(255, 255, 255, 0.02);
+}
+
+.modul-item:hover { 
+    background: #232f54;
+    border-color: rgba(0, 180, 216, 0.2);
+}
+
+.modul-item:last-child { margin-bottom: 0; }
+.modul-info { display: flex; align-items: center; gap: 15px; }
+.modul-icon { font-size: 26px; }
+.modul-name { color: #ffffff; font-size: 14px; font-weight: 500; }
+.modul-size { color: #64748b; font-size: 12px; margin-top: 2px; }
+
+/* Tombol Akses Berkas Dokumentasi Matematika */
+.btn-download-demo {
+    background: transparent;
+    color: #00b4d8;
+    border: 1px solid #00b4d8;
+    padding: 8px 16px;
+    font-size: 13px;
+    font-weight: 600;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.btn-download-demo:hover { 
+    background: linear-gradient(135deg, #00b4d8 0%, #0077b6 100%);
+    color: #ffffff;
+    border-color: transparent;
+    box-shadow: 0 0 10px rgba(0, 180, 216, 0.4);
+}
+
+/* Modifikasi Variasi Tombol Putar Video Berbasis Hijau Emerald */
+.btn-download-demo.video-btn {
+    color: #52b788;
+    border-color: #52b788;
+}
+
+.btn-download-demo.video-btn:hover {
+    background: linear-gradient(135deg, #52b788 0%, #2d6a4f 100%);
+    color: #ffffff;
+    border-color: transparent;
+    box-shadow: 0 0 10px rgba(82, 183, 136, 0.4);
+}
+
+/* =========================================================================
+   MODUL 2 SUB-ELEMENT: LAB IMMERSIVE MEDIA (AR VIEW CAMERA)
+   ========================================================================= */
+.ar-camera-view {
+    position: relative;
+    width: 100%;
+    max-width: 500px;
+    height: 260px;
+    background: #334155;
+    margin: 0 auto;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 3px solid #475569;
+    overflow: hidden;
+}
+
+.ar-camera-placeholder {
+    text-align: center;
+    color: #ffffff;
+    padding: 20px;
+}
+
+.ar-cam-icon {
+    font-size: 50px;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.ar-camera-placeholder p {
+    font-size: 14px;
+    color: #cbd5e1;
+    margin-top: 5px;
+}
+
+.ar-reaction-emoji {
+    font-size: 60px;
+    display: block;
+}
+
+.ar-reaction-title {
+    font-size: 20px;
+    margin-bottom: 5px;
+}
+
+.title-cyan { color: #00b4d8; }
+.title-orange { color: #f59e0b; }
+
+.ar-xp-text {
+    font-size: 14px;
+    color: #52b788;
+    font-weight: bold;
+}
+
+.ar-sub-text {
+    font-size: 12px;
+    color: #94a3b8;
+}
+
+/* Animasi Kejutan Goyang Efek Mengocok Tabung Reaksi (H2O) */
+.animated-shake {
+    animation: shake 0.5s ease infinite alternate;
+}
+@keyframes shake {
+    0% { transform: translate(1px, 1px) rotate(0deg); }
+    10% { transform: translate(-1px, -2px) rotate(-1deg); }
+    20% { transform: translate(-3px, 0px) rotate(1deg); }
+    30% { transform: translate(0px, 2px) rotate(0deg); }
+    40% { transform: translate(1px, -1px) rotate(1deg); }
+    50% { transform: translate(-1px, 2px) rotate(-1deg); }
+}
+
+/* =========================================================================
+   MODUL 3 SUB-ELEMENT: AI ADAPTIVE KUIS DINAMIS
+   ========================================================================= */
+.quiz-container {
+    background: #0b132b;
+    padding: 25px;
+    border-radius: 12px;
+    max-width: 550px;
+    margin: 0 auto;
+    text-align: left;
+    border-left: 4px solid #00b4d8;
+}
+
+.quiz-question-text {
+    color: #ffffff;
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+.quiz-options-group {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.quiz-options-group label {
+    color: #94a3b8;
+    cursor: pointer;
+    font-size: 15px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.btn-submit-quiz {
+    padding: 10px 20px;
+    background: linear-gradient(135deg, #00b4d8 0%, #0077b6 100%);
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: opacity 0.2s;
+}
+.btn-submit-quiz:hover { opacity: 0.9; }
+
+.quiz-analysis-box {
+    margin-top: 20px;
+    display: none;
+    padding-top: 15px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    font-size: 14px;
+}
+
+.analysis-status-success { color: #52b788; font-weight: bold; }
+.analysis-status-danger { color: #ef4444; font-weight: bold; }
+.analysis-desc { color: #cbd5e1; margin-top: 5px; line-height: 1.5; }
+
+/* STATS SECTION */
+.stats-section {
+    background: linear-gradient(135deg, #1c2541 0%, #0b132b 100%);
+    padding: 80px 0;
+    text-align: center;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 40px;
+}
+
+.stat-item h2 {
+    font-size: 48px;
+    color: #00b4d8;
+    margin-bottom: 10px;
+    font-weight: 700;
+}
+
+.stat-item p {
+    color: #94a3b8;
+    font-size: 16px;
+}
+
+/* FOOTER */
+footer {
+    background-color: #080f21;
+    color: #64748b;
+    padding: 40px 0;
+    text-align: center;
+    font-size: 14px;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+footer p span {
+    color: #00b4d8;
+}
+
+/* ==========================================
+   MEDIA QUERY UNTUK HP / MOBILE (RESPONSIF)
+   ========================================== */
+@media (max-width: 768px) {
+    .navbar {
+        padding: 15px 0;
+        position: relative;
+    }
+    
+    nav {
+        display: none;
+        width: 100%;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        background-color: rgba(11, 19, 43, 0.98);
+        border-bottom: 1px solid rgba(0, 180, 216, 0.2);
+        padding: 20px 0;
+    }
+
+    nav ul {
+        flex-direction: column;
+        align-items: flex-start;
+        width: 88%;
+        margin: 0 auto;
+    }
+
+    nav ul li {
+        margin-left: 0;
+        margin-bottom: 15px;
+        width: 100%;
+    }
+
+    nav ul li a {
+        display: block;
+        font-size: 16px;
+        padding: 5px 0;
+    }
+
+    .hamburger {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        width: 24px;
+        height: 18px;
+        cursor: pointer;
+    }
+
+    .hamburger span {
+        width: 100%;
+        height: 2px;
+        background-color: #ffffff;
+        transition: all 0.3s ease;
+    }
+
+    .menu-toggle:checked ~ nav {
+        display: block;
+    }
+
+    .grid, .stats-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .hero {
+        padding: 140px 0 80px 0;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    .section-title {
+        font-size: 28px;
+    }
+
+    .demo-area {
+        padding: 20px;
+    }
+
+    /* Penyesuaian Flexbox List Modul Matematika Baru di HP */
+    .modul-item {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 14px;
+    }
+
+    .btn-download-demo {
+        width: 100%;
+        text-align: center;
+        padding: 10px;
+    }
+}

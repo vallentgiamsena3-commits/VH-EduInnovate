@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VH DIGIEDUCATION | Smart Digital Solutions</title>
+    <!-- Menyambungkan ke file CSS eksternal -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- HEADER MENU / NAVBAR -->
+    <header>
+        <div class="container navbar">
+            <div class="logo">VH<span>EduInnovate.</span></div>
+            
+            <!-- Tombol Hamburger untuk HP -->
+            <input type="checkbox" id="menu-toggle" class="menu-toggle">
+            <label for="menu-toggle" class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+
+            <nav>
+                <ul>
+                    <li><a href="#home" class="nav-link active">Beranda</a></li>
+                    <li><a href="#problems" class="nav-link">Tantangan Nyata</a></li>
+                    <li><a href="#solutions" class="nav-link">Solusi Digital</a></li>
+                    <li><a href="#stats" class="nav-link">Data & Dampak</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section id="home" class="hero">
+        <div class="container hero-content">
+            <div class="hero-tag">Inovasi Pendidikan Di Era Digital</div>
+            <h1>Smart Digital Solutions for <br><span>Real World Problems</span></h1>
+            <p>Mengatasi krisis pembelajaran global mutakhir melalui teknologi pintar yang dirancang untuk akses inklusif, kurikulum adaptif, dan ekosistem pendidikan yang adil.</p>
+            <a href="#solutions" class="btn-primary">Pelajari Solusi</a>
+        </div>
+    </section>
+
+    <!-- TANTANGAN NYATA -->
+    <section id="problems" class="problems">
+        <div class="container">
+            <h2 class="section-title">Masalah Nyata di Dunia Pendidikan</h2>
+            <p class="section-subtitle">Tantangan kritis yang menghambat potensi jutaan pelajar di seluruh dunia berdasarkan analisis lanskap pendidikan global saat ini.</p>
+            <div class="grid">
+                <div class="card problem-card">
+                    <h3>1. Krisis Akses & Latensi Geografis</h3>
+                    <p>Krisis akses dan latensi geografis adalah tantangan utama digitalisasi di negara kepulauan, di mana kontur wilayah dan jarak ekstrem menghambat pembangunan infrastruktur kabel serat optik. Hal ini menyebabkan kesenjangan digital yang parah, lambatnya transfer data, serta tingginya biaya konektivitas di wilayah pelosok.</p>
+                    <div class="problem-meta">Dampak: Penurunan Kualitas Real-Time</div>
+                </div>
+                <div class="card problem-card">
+                    <h3>2. De-eskalasi Keterlibatan (Pasif)</h3>
+                    <p>De-eskalasi keterlibatan pasif dalam inovasi digital adalah strategi mengurangi ketergantungan atau membatasi paparan otomatis terhadap teknologi tertentu tanpa memutusnya sepenuhnya. Tujuannya adalah menekan risiko keamanan, mencegah kelelahan digital, dan mengalihkan fokus dari adopsi pasif ke inovasi yang lebih terarah, sadar, dan bernilai.</p>
+                    <div class="problem-meta">Fakta: Pemulihan Fokus Melalui Pembatasan</div>
+                </div>
+                <div class="card problem-card">
+                    <h3>3. Kurikulum Masal Tanpa Personalisasi</h3>
+                    <p>Di era transformasi digital yang berkembang pesat, inovasi kurikulum menjadi sangat penting untuk menjawab kebutuhan zaman yang terus berubah. Namun, penerapan kurikulum yang bersifat masal (one-size-fits-all) tanpa adanya personalisasi justru menciptakan berbagai tantangan dan kesenjangan. Pembelajaran yang kaku dan seragam sering kali gagal mengakomodasi keragaman kecepatan belajar, minat, dan potensi masing-masing peserta didik.</p>
+                    <div class="problem-meta">Risiko: Kehilangan Potensi Individu</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SOLUSI DIGITAL / INOVASI -->
+    <section id="solutions" class="solutions">
+        <div class="container">
+            <h2 class="section-title">Inovasi Solusi Digital Kami</h2>
+            <p class="section-subtitle">Klik pada salah satu kartu solusi di bawah ini untuk langsung menjalankan dan mencoba modul interaktifnya.</p>
+            
+            <div class="grid">
+                <!-- Solusi 1: Edge Cloud -->
+                <div class="card solution-card" id="btn-edge-cloud" style="cursor: pointer;">
+                    <div class="icon">☁️</div>
+                    <h3>Edge-Cloud Inklusif (Asinkron)</h3>
+                    <p>Sistem distribusi konten lokal terenkripsi yang memungkinkan sinkronisasi materi standar nasional saat sinyal tersedia, dan dapat diakses secara offline penuh oleh siswa.</p>
+                    <div class="solution-tech">Arsitektur: PWA & Local-Mesh Server</div>
+                </div>
+
+                <!-- Solusi 2: AR & Gamifikasi -->
+                <div class="card solution-card" id="btn-ar-gamify" style="cursor: pointer;">
+                    <div class="icon">👓</div>
+                    <h3>Immersive Media (AR & Gamifikasi)</h3>
+                    <p>Modul laboratorium virtual berbasis Augmented Reality yang mengubah perangkat seluler standar menjadi lab kimia atau simulasi ruang angkasa interaktif 3D guna mendongkrak keterlibatan aktif.</p>
+                    <div class="solution-tech">Teknologi: WebAR & Gamified Analytics</div>
+                </div>
+
+                <!-- Solusi 3: AI Adaptive -->
+                <div class="card solution-card" id="btn-ai-adaptive" style="cursor: pointer;">
+                    <div class="icon">🧠</div>
+                    <h3>AI Adaptive Learning Engine</h3>
+                    <p>Mesin berbasis kecerdasan buatan (AI) yang terus memetakan kemampuan kognitif murid, lalu memformulasikan jalur belajar (learning path) personal secara real-time demi efisiensi optimal.</p>
+                    <div class="solution-tech">Mesin: LLM & Predictive Student Models</div>
+                </div>
+            </div>
+
+            <!-- AREA DISPLAY DEMO INTERAKTIF (Bersih dari Inline Styles) -->
+            <div id="solution-demo-area" class="demo-area">
+                <h4 id="demo-title">Nama Teknologi</h4>
+                <div id="demo-content">Konten simulasi akan muncul di sini...</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- INFORMASI TAMBAHAN: DATA & DAMPAK -->
+    <section id="stats" class="stats-section">
+        <div class="container">
+            <h2 class="section-title">Target Dampak Transformasi Digital</h2>
+            <p class="section-subtitle">Proyeksi keberhasilan implementasi solusi pintar dalam skala ekosistem pendidikan makro.</p>
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <h2>99%</h2>
+                    <p>Uptime Akses Konten Offline</p>
+                </div>
+                <div class="stat-item">
+                    <h2>3.5x</h2>
+                    <p>Peningkatan Retensi Belajar Siswa</p>
+                </div>
+                <div class="stat-item">
+                    <h2>50%</h2>
+                    <p>Akselerasi Pemahaman Materi via AI</p>
+                </div>
+                <div class="stat-item">
+                    <h2>0k</h2>
+                    <p>Ketergantungan Infrastruktur Fisik Mahal</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+            <p>Design By VH<span>TEAM.</span> | Smart Digital Solutions for Education Innovation.</p>
+        </div>
+    </footer>
+
+    <!-- LOGIKA JAVASCRIPT JALANNYA SIMULASI -->
+    <script>
+        const btnEdge = document.getElementById('btn-edge-cloud');
+        const btnAr = document.getElementById('btn-ar-gamify');
+        const btnAi = document.getElementById('btn-ai-adaptive');
+        
+        const demoArea = document.getElementById('solution-demo-area');
+        const demoTitle = document.getElementById('demo-title');
+        const demoContent = document.getElementById('demo-content');
+
+        // Fungsi Global Menampilkan Demo Area
+        function tampilkanDemo(judul, kontenHtml) {
+            demoArea.style.display = "block";
+            demoTitle.innerHTML = judul;
+            demoContent.innerHTML = kontenHtml;
+            demoArea.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        }
+
+        // =========================================================================
+        // 1. MODUL 1: EDGE-CLOUD SIMULATOR (DENGAN TAMPILAN BERKAS OFFLINE BARU)
+        // =========================================================================
+        btnEdge.addEventListener('click', () => {
+            tampilkanDemo(
+                "📡 Modul Simulator Edge-Cloud (Akses Offline PWA)", 
+                `<p class="demo-instructions">Simulasikan pemutusan jaringan internet utama untuk menguji fungsionalitas distribusi konten lokal.</p>
+                 
+                 <div class="demo-btn-group">
+                    <button onclick="setInternetStatus(false)" class="btn-action-danger">Putuskan Internet (Offline Mode)</button>
+                    <button onclick="setInternetStatus(true)" class="btn-action-success">Sambungkan Internet (Online Mode)</button>
+                 </div>
+
+                 <div class="simulation-box">
+                    <p class="status-text">Status Jaringan: <span id="net-status" class="status-online">ONLINE</span></p>
+                    <div id="edge-console" class="console-box">
+                        [Sistem]: Siap menerima instruksi konfigurasi jaringan ekosistem...
+                    </div>
+                 </div>`
+            );
+        });
+
+        // Fungsi kontrol status internet & otomatisasi render arsitektur daftar file matematika offline
+        window.setInternetStatus = function(isOnline) {
+            const netStatus = document.getElementById('net-status');
+            const consoleLog = document.getElementById('edge-console');
+            
+            if (!isOnline) {
+                netStatus.innerText = "OFFLINE (Terputus)";
+                netStatus.className = "status-offline";
+                
+                consoleLog.innerHTML = `
+                    <div class="console-alert-danger">[Peringatan]: Koneksi ISP Utama Hilang!</div>
+                    [Sistem]: Mengalihkan jalur data ke Local-Mesh Server terdekat...<br>
+                    <div class="console-alert-success">[Sukses]: Protokol PWA aktif. Aset edukasi dialokasikan dari penyimpanan lokal (Cache Storage).</div>
+                    
+                    <!-- DAFTAR UNDUHAN FILE MATEMATIKA OFFLINE -->
+                    <div class="modul-container">
+                        <h5 class="modul-header">📚 Berkas Pembelajaran Matematika (Tersedia Offline)</h5>
+                        
+                        <div class="modul-item">
+                            <div class="modul-info">
+                                <span class="modul-icon">📄</span>
+                                <div>
+                                    <div class="modul-name">Modul_Aljabar_Linear_Kelas_X.pdf</div>
+                                    <div class="modul-size">Ukuran: 4.2 MB • Sumber: Local Storage (PWA)</div>
+                                </div>
+                            </div>
+                            <button class="btn-download-demo" onclick="alert('Membuka dokumen Aljabar Linear secara Offline (0 Kuota)!')">Buka PDF</button>
+                        </div>
+
+                        <div class="modul-item">
+                            <div class="modul-info">
+                                <span class="modul-icon">🎬</span>
+                                <div>
+                                    <div class="modul-name">Video_Tutorial_Geometri_Ruang_Dasar.mp4</div>
+                                    <div class="modul-size">Ukuran: 28.5 MB • Sumber: Local Mesh Server</div>
+                                </div>
+                            </div>
+                            <button class="btn-download-demo video-btn" onclick="alert('Memutar Video Tutorial Geometri Ruang secara Offline (0 Kuota)!')">Putar Video</button>
+                        </div>
+
+                        <div class="modul-item">
+                            <div class="modul-info">
+                                <span class="modul-icon">📄</span>
+                                <div>
+                                    <div class="modul-name">Bank_Soal_Trigonometri_Analitis.pdf</div>
+                                    <div class="modul-size">Ukuran: 1.8 MB • Sumber: Local Storage (PWA)</div>
+                                </div>
+                            </div>
+                            <button class="btn-download-demo" onclick="alert('Membuka dokumen Bank Soal Trigonometri secara Offline (0 Kuota)!')">Buka PDF</button>
+                        </div>
+                    </div>`;
+            } else {
+                netStatus.innerText = "ONLINE (Tersambung)";
+                netStatus.className = "status-online";
+                consoleLog.innerHTML = `[Sistem]: Terhubung kembali ke Cloud Pusat.<br>
+                                        [Sistem]: Memulai sinkronisasi otomatis untuk unggah data analitik kognitif siswa...<br>
+                                        <div class="console-alert-info">[Sukses]: Log aktivitas belajar offline berhasil disinkronkan ke server utama.</div>`;
+            }
+        }
+
+        // =========================================================================
+        // 2. MODUL 2: WEB-AR & GAMIFIKASI (LAB VIRTUAL INTERAKTIF)
+        // =========================================================================
+        btnAr.addEventListener('click', () => {
+            tampilkanDemo(
+                "🧪 Modul Laboratorium Kimia Virtual (WebAR & Gamifikasi)", 
+                `<p class="demo-instructions">Gabungkan dua senyawa kimia di bawah ini untuk melihat reaksi langsung melalui simulasi lensa kamera AR.</p>
+                 
+                 <div class="demo-btn-group">
+                    <button onclick="reaksiKimia('H2O')" class="btn-action-cyan">Tuangkan Hidrogen + Oksigen</button>
+                    <button onclick="reaksiKimia('NaCl')" class="btn-action-orange">Tuangkan Natrium + Klorida</button>
+                 </div>
+
+                 <div class="ar-camera-view">
+                    <div id="ar-view" class="ar-camera-placeholder">
+                        <span class="ar-cam-icon">📷</span>
+                        <h5>Kamera AR Aktif</h5>
+                        <p>Pilih zat kimia di atas untuk diletakkan di atas meja realitas virtual.</p>
+                    </div>
+                 </div>`
+            );
+        });
+
+        window.reaksiKimia = function(jenis) {
+            const arView = document.getElementById('ar-view');
+            if (jenis === 'H2O') {
+                arView.innerHTML = `
+                    <span class="ar-reaction-emoji animated-shake">💧</span>
+                    <h5 class="ar-reaction-title title-cyan">Senyawa Air (H₂O) Berhasil Dibentuk</h5>
+                    <p class="ar-xp-text">🎉 +50 XP Gamifikasi Didapatkan!</p>
+                    <p class="ar-sub-text">Piala "Young Chemist" diperbarui di profil Anda.</p>
+                `;
+            } else if (jenis === 'NaCl') {
+                arView.innerHTML = `
+                    <span class="ar-reaction-emoji">🧂</span>
+                    <h5 class="ar-reaction-title title-orange">Kristal Garam Dapur (NaCl) Terbentuk</h5>
+                    <p class="ar-xp-text">🎉 +40 XP Gamifikasi Didapatkan!</p>
+                    <p class="ar-sub-text">Struktur kisi kubus mikro tervisualisasi sempurna dalam format 3D.</p>
+                `;
+            }
+        }
+
+        // =========================================================================
+        // 3. MODUL 3: AI ADAPTIVE LEARNING ENGINE (KUIS DINAMIS)
+        // =========================================================================
+        btnAi.addEventListener('click', () => {
+            tampilkanDemo(
+                "🤖 Modul Tes Kognitif Real-Time AI Adaptive Learning", 
+                `<p class="demo-instructions">Jawab pertanyaan matematika dasar berikut. Algoritma AI akan langsung mendesain soal berikutnya berdasarkan kebenaran jawaban Anda.</p>
+                 
+                 <div id="ai-quiz-box" class="quiz-container">
+                    <h5 id="quiz-question" class="quiz-question-text">Pertanyaan Level 1 (Dasar): Berapakah hasil dari 5 + 3 * 2?</h5>
+                    
+                    <div class="quiz-options-group">
+                        <label><input type="radio" name="math-opt" value="wrong1"> 16</label>
+                        <label><input type="radio" name="math-opt" value="correct"> 11</label>
+                        <label><input type="radio" name="math-opt" value="wrong2"> 10</label>
+                    </div>
+
+                    <button onclick="submitAiQuiz()" class="btn-submit-quiz">Kirim Jawaban Ke AI</button>
+                    
+                    <div id="ai-analysis" class="quiz-analysis-box"></div>
+                 </div>`
+            );
+        });
+
+        window.submitAiQuiz = function() {
+            const selectedOpt = document.querySelector('input[name="math-opt"]:checked');
+            const aiAnalysis = document.getElementById('ai-analysis');
+            
+            if (!selectedOpt) {
+                alert("Silakan pilih salah satu jawaban terlebih dahulu!");
+                return;
+            }
+
+            aiAnalysis.style.display = "block";
+
+            if (selectedOpt.value === 'correct') {
+                aiAnalysis.innerHTML = `
+                    <p class="analysis-status-success">✓ Jawaban Anda Benar (Skor Kognitif Meningkat)!</p>
+                    <p class="analysis-desc"><b>Tindakan Adaptif AI:</b> Melakukan eskalasi materi otomatis. Soal berikutnya diubah ke <b>Level 2 (Aljabar Menengah)</b> untuk memaksimalkan potensi belajar Anda.</p>
+                `;
+            } else {
+                aiAnalysis.innerHTML = `
+                    <p class="analysis-status-danger">✗ Jawaban Anda Kurang Tepat (Mendeteksi Miskonsepsi Aturan Perkalian).</p>
+                    <p class="analysis-desc"><b>Tindakan Adaptif AI:</b> Mengganti materi lanjutan ke bentuk modul remedial grafis interaktif mengenai tata urutan operasi hitung matematika dasar sebelum diizinkan naik level.</p>
+                `;
+            }
+        }
+
+        // Script Kontrol Navigasi Navbar HP Active State
+        const navLinks = document.querySelectorAll('.nav-link');
+        const menuToggle = document.getElementById('menu-toggle');
+
+        navLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                navLinks.forEach(nav => nav.classList.remove('active'));
+                link.classList.add('active');
+                menuToggle.checked = false; 
+            });
+        });
+    </script>
+</body>
+</html>
